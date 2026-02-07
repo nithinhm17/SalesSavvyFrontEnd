@@ -17,7 +17,7 @@ const AppRoutes = () => {
       <Route path="/UserCartPage" element={<CartPage />} />
       <Route path="/orders" element={<OrderPage />} />
       <Route path="/admin" element={<AdminLogin />} />
-      <Route path="/admindashboard" element={<AdminDashboard />} />
+      <Route path="/adminhome" element={<AdminDashboard />} />
     </Routes>
   );
 };
